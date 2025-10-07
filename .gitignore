@@ -20,4 +20,4 @@ yarn-error.log
 /.vscode
 *~
 *.bak
-*.tmp
+*.tmpstorage/logs/
